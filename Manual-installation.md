@@ -1,7 +1,7 @@
 ### Backend
 ```
 cd repo/backend
-pyhton3 -m uv sync
+python -m uv sync
 python -m uv run uvicorn app.main:app --reload --port 8080
 ```
 
