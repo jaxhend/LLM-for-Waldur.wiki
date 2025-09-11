@@ -1,2 +1,3 @@
  # Backend overview
-### Stack: Python + FastAPI
+* **Used technologies and frameworks:** Python, FastAPI, Uvicorn
+* 
