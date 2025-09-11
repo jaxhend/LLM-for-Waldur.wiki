@@ -1,4 +1,4 @@
-## Frontend Overview
+# Frontend Overview
 
 - **Frameworks:** Next.js, TypeScript
 - **UI Template:** [assistant-ui](https://www.assistant-ui.com/)
