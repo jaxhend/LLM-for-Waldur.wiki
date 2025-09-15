@@ -2,7 +2,7 @@
 ```
 cd repo/backend
 python -m uv sync
-python -m uv run uvicorn app.main:app --reload --port 8080
+python -m uv run uvicorn app.main:app --reload --port 8000
 ```
 
 ### LLM
