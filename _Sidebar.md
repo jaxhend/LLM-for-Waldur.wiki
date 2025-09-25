@@ -1,5 +1,5 @@
 # Navigation
-- [Frontend](Frontend)
-- [Backend](Backend)
-- [Deployment](Deployment)
-- [Manual installation](Manual-installation)
+### [Frontend](Frontend)
+### [Backend](Backend)
+### [Deployment](Deployment)
+### [Manual installation](Manual-installation)
