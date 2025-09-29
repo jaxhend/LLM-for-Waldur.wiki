@@ -20,6 +20,15 @@ yarn run dev
 
 
 ### Backend API test
+Invoke test:
 ```
-curl -X POST http://127.0.0.1:8080/api/v1/chat -H "Content-Type: application/json" -d "{ \"messages\":[{\"role\":\"system\",\"content\":\"Be concise.\"},{\"role\":\"user\",\"content\":\"Explain RAG in one sentence.\"}], \"model\":\"llama3.2:1b\", \"temperature\":0.3, \"stream\":false }"
+curl -X POST http://127.0.0.1:8000/api/lc/chat/invoke \
+  -H "Content-Type: application/json" \
+  -d '{"input":"Explain RAG in one sentence."}'
+```
+Stream test:
+```
+	curl -N -X POST http://127.0.0.1:8000/api/lc/chat/stream \
+  -H "Content-Type: application/json" \
+  -d '{"input":"Explain RAG in one sentence."}'
 ```
