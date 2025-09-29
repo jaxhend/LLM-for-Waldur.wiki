@@ -17,8 +17,8 @@
 2. LangServe hands input to the chat chain.
 3. Chain calls Ollama via ChatOllama.
 4. Responses are returned as either:
-  - Single JSON (invoke)
-  - SSE (Server-Sent Events) (stream)
+   - Single JSON (invoke)
+   - SSE (Server-Sent Events) (stream)
 5. Logs are emitted in structured JSON (request ID, path, status).
 
 
