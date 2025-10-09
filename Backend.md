@@ -34,7 +34,7 @@
 * All output goes to stdout (easier for K8s usage).
 
 ## Health
-* /api/health
+* GET /api/health
    
 
   
