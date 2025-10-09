@@ -33,10 +33,8 @@
 * Errors capture stack traces for easier debugging.
 * All output goes to stdout (easier for K8s usage).
 
-## Health (these are built-in, comes with framework)
-* /docs -> OpenAPI & LangServe docs
-* /api/lc/chat/playground -> LangServe playground UI
-
+## Health
+* /api/health
    
 
   
